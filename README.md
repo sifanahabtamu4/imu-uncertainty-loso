@@ -2,11 +2,11 @@
 
 **Status: preliminary study, in progress.** This is not a publication. The numbers are reported as they came out, with no tuning after the results were seen.
 
-This study builds on the model in *Characterizing Proximal Kinematic Fatigue Profiles Using a Standalone IoMT Wrist Sensor* (ASET 2026; code: [imu-kinematic-fatigue-profiling](https://github.com/sifanahabtamu4/imu-kinematic-fatigue-profiling)). It keeps that paper's recordings, segmentation, pseudo-label rule and CNN–LSTM, and makes one change.
+This study builds on the model in *Characterizing Proximal Kinematic Fatigue Profiles Using a Standalone IoMT Wrist Sensor* (accepted at ASET 2026, not yet published; code: [imu-kinematic-fatigue-profiling](https://github.com/sifanahabtamu4/imu-kinematic-fatigue-profiling)). It keeps that paper's recordings, segmentation, pseudo-label rule and CNN–LSTM, and makes one change.
 
 ## The question
 
-The published model gives each exercise repetition a binary label, "optimal" or "degraded". This study instead asks the model for a **90% range** around the underlying deviation score (5th, 50th and 95th percentiles). It then tests two things:
+The original model gives each exercise repetition a binary label, "optimal" or "degraded". This study instead asks the model for a **90% range** around the underlying deviation score (5th, 50th and 95th percentiles). It then tests two things:
 
 1. Does that range still contain the true score 90% of the time when the model meets **a person it has never seen**?
 2. Does the range **widen** when the sensor slips on the wrist, as a trustworthy range should?
@@ -14,10 +14,10 @@ The published model gives each exercise repetition a binary label, "optimal" or 
 ## Method
 
 - **Data:** 15 participants and 3,001 repetitions from an Apple Watch Series 8 worn on the dominant wrist, sampled at 100 Hz. The data isn't public; see [Data](#data).
-- **Target:** the published dynamic time warping (DTW) deviation score, z-scored with the training fold's statistics. A score of z > 1.5 reproduces the published "degraded" labels exactly in every fold, with 0 mismatches.
+- **Target:** the original dynamic time warping (DTW) deviation score, z-scored with the training fold's statistics. A score of z > 1.5 reproduces the original "degraded" labels exactly in every fold, with 0 mismatches.
 - **Validation:** leave-one-subject-out, 15 folds. Each person is held out once.
 - **Models:** both models share the same layers and starting weights, and are trained on the same split and augmented data.
-  - **Binary model:** the published model, unchanged.
+  - **Binary model:** the original model, unchanged.
   - **Quantile model:** the same network, with the quality output replaced by three outputs (lower bound, median, upper bound). The bounds are built so they can't cross, and the model is trained with pinball loss at 0.05, 0.50 and 0.95.
 - **Seeds:** 5, so 5 × 15 × 2 = 150 training runs. Results are the mean across seeds, with the min–max range where it matters.
 - **Seen people:** coverage on people the model was trained on is measured on the 20% validation split of each training fold.
@@ -78,9 +78,9 @@ The published model gives each exercise repetition a binary label, "optimal" or 
 - **New vs. seen people:** the spread of the median across the 5 seeds is 1.11× larger on new people (p = 0.14, not significant).
 - **Under a 30° twist:** the spread is 1.71× the clean spread, against 1.14× for the quantile range. Disagreement between models reacts to slip more than the range does.
 
-### 5. Step 0: reproducing the published model
+### 5. Step 0: reproducing the original model
 
-| Metric | Published | 5 seeded runs | Inside the range? |
+| Metric | Accepted paper | 5 seeded runs | Inside the range? |
 |---|---|---|---|
 | Exercise accuracy | 0.8873 | 0.8853–0.9024 | yes |
 | Exercise macro-F1 | 0.8287 | 0.8275–0.8461 | yes |
@@ -89,7 +89,7 @@ The published model gives each exercise repetition a binary label, "optimal" or 
 | Degraded precision | 0.542 | 0.4974–0.5617 | yes |
 | Degraded recall | 0.616 | 0.4848–0.5631 | **no** |
 
-The seeded runs raise 386–403 "degraded" alerts, against 450 in the published run. The cause is not yet known. A diagnostic with its decision rule fixed in advance is in `diagnostics/recall_gap/PLAN.md`, but it has not been run yet. The study's own results do not depend on this gap.
+The seeded runs raise 386–403 "degraded" alerts, against 450 in the run reported in the accepted paper. The cause is not yet known. A diagnostic with its decision rule fixed in advance is in `diagnostics/recall_gap/PLAN.md`, but it has not been run yet. The study's own results do not depend on this gap.
 
 ## What this means
 
@@ -98,12 +98,12 @@ On people it has seen, the model's 90% range is about right. On a new person it 
 ## Limitations
 
 - **Only 15 participants.** Several folds have fewer than 200 repetitions.
-- **Angle wrap-around in the labels.** Roll and Yaw jump by 2π when the arm passes ±π. 484 of the 3,001 repetitions contain such a jump, and 160 of the 396 degraded labels fall on them. Unwrapping the angles would change 213 labels. This study keeps the published labels so it stays comparable.
+- **Angle wrap-around in the labels.** Roll and Yaw jump by 2π when the arm passes ±π. 484 of the 3,001 repetitions contain such a jump, and 160 of the 396 degraded labels fall on them. Unwrapping the angles would change 213 labels. This study keeps the original labels so it stays comparable.
 - **The score mostly measures orientation.** About 67% of the DTW cost comes from Roll, Pitch and Yaw, 32% from the gyroscope and about 1% from the accelerometer.
 - **A built-in shift between seen and new people.** Templates and thresholds come from the training people. So 7.7% of training repetitions are labelled degraded, against 13.2% of held-out repetitions. Part of the coverage drop is this shift, and it is also what a deployed system would face.
 - **The seen-people coverage is slightly optimistic.** The validation split also drives early stopping and contributed to the templates.
 - **The range bounds the network's error, not movement noise.** The target is a fixed score computed from each repetition, so the range is about how far the network's estimate is from that score.
-- **The quantile models may be under-trained.** 42 of the 75 quantile runs reached the 30-epoch limit, which is the published setting kept for a fair comparison. No binary run did. Coverage on seen people is on target (91%), but longer training has not been tested.
+- **The quantile models may be under-trained.** 42 of the 75 quantile runs reached the 30-epoch limit, which is the original setting, kept for a fair comparison. No binary run did. Coverage on seen people is on target (91%), but longer training has not been tested.
 - **The simulated slip is a rotation of the whole watch.** The z-axis case is a twist on the watch face, not a band sliding round the wrist.
 - **The Step 0 recall gap is unexplained** (see above).
 
