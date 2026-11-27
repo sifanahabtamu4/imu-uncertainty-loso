@@ -1,0 +1,21 @@
+# Participant data and anything derived per repetition: never published
+data/
+*.csv
+!results/summary/*.csv
+cache/
+results*/preds/
+results_smoke/
+*.npz
+
+# Saved models
+*.h5
+*.keras
+
+# Python / notebooks / OS
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+venv/
+.venv/
+.DS_Store
+Thumbs.db

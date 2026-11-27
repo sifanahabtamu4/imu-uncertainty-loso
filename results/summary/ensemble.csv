@@ -1,0 +1,2 @@
+members,folds,spread_seen_mean,spread_new_mean,ratio_new_vs_seen,p_new_vs_seen_wilcoxon,ratio_slip_vs_clean__z_random,ratio_slip_vs_clean__z_0,ratio_slip_vs_clean__z_5,ratio_slip_vs_clean__z_10,ratio_slip_vs_clean__z_20,ratio_slip_vs_clean__z_30,ratio_slip_vs_clean__x_random,ratio_slip_vs_clean__x_0,ratio_slip_vs_clean__x_5,ratio_slip_vs_clean__x_10,ratio_slip_vs_clean__x_20,ratio_slip_vs_clean__x_30
+5,15,0.1775,0.1977,1.1138,0.1354,1.3447,1.0000,1.0031,1.0635,1.3137,1.7092,1.2620,1.0000,1.0242,1.0808,1.2531,1.4534

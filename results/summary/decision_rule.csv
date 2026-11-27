@@ -1,0 +1,6 @@
+seed,alerts,true_alerts,false_alerts,precision,recall,abstain_rate,degraded_alerted,degraded_abstained,degraded_silent_miss,degraded_total,binary_precision_at_same_recall,binary_recall_reached,median_precision_at_same_recall,median_recall_reached,auc_median_fold_mean,auc_lower_fold_mean,auc_binary_fold_mean,auc_median_pooled,auc_lower_pooled,auc_binary_pooled
+0,2,2,0,1.0000,0.0051,0.1933,2,241,153,396,0.5000,0.0051,1.0000,0.0051,0.8747,0.8112,0.9067,0.8299,0.7836,0.8737
+1,0,0,0,,0.0000,0.1763,0,223,173,396,,,,,0.8565,0.7940,0.8926,0.8042,0.7407,0.8626
+2,4,4,0,1.0000,0.0101,0.2139,4,251,141,396,0.8000,0.0101,1.0000,0.0101,0.8664,0.8218,0.8923,0.8216,0.7684,0.8641
+3,0,0,0,,0.0000,0.2333,0,233,163,396,,,,,0.8239,0.7774,0.8627,0.7773,0.7208,0.7951
+4,0,0,0,,0.0000,0.1936,0,253,143,396,,,,,0.8625,0.8167,0.8994,0.8333,0.7841,0.8440

@@ -1,0 +1,254 @@
+
+=== run started 2026-11-16 17:51 | smoke test: False | python 3.11.9 | Windows
+tensorflow    2.21.0    
+tslearn       0.8.1     
+numpy         1.26.4    
+scipy         1.17.1    
+scikit-learn  1.8.0     
+repetitions: 3001 (published 3,001) | people: 15 | repetitions with an angle wrap-around: 484
+  labels fold  2/15 (Subject_02): 5s
+  labels fold  3/15 (Subject_03): 5s
+  labels fold  4/15 (Subject_04): 5s
+  labels fold  5/15 (Subject_05): 6s
+  labels fold  6/15 (Subject_06): 5s
+  labels fold  7/15 (Subject_07): 6s
+  labels fold  8/15 (Subject_08): 6s
+  labels fold  9/15 (Subject_09): 6s
+  labels fold 10/15 (Subject_10): 5s
+  labels fold 11/15 (Subject_11): 5s
+  labels fold 12/15 (Subject_12): 5s
+  labels fold 13/15 (Subject_13): 6s
+  labels fold 14/15 (Subject_14): 5s
+  labels fold 15/15 (Subject_15): 6s
+labels: {'n_reps': 3001, 'folds_labelled': 15, 'held_out_degraded': 396, 'held_out_degraded_rate': 0.13195601466177942, 'in_sample_degraded_rate_mean': 0.07681696501729691, 'in_sample_degraded_rate_min': 0.07403471484236628, 'in_sample_degraded_rate_max': 0.08040201005025126, 'reps_with_angle_wrap': 484}
+held-out degraded: 396 (published 396)
+150 model runs to do (5 seeds x 15 folds x 2 models, finished runs skipped)
+  seed 0 fold  1 (Subject_01) binary  : 21 epochs, 90s
+  seed 0 fold  1 (Subject_01) quantile: 30 epochs, 125s
+  -> about 1.9 min per model run; about 4.7 h left for the remaining 148 runs
+  seed 0 fold  2 (Subject_02) binary  : 10 epochs, 47s
+  seed 0 fold  2 (Subject_02) quantile: 30 epochs, 230s
+  -> about 2.1 min per model run; about 5.2 h left for the remaining 146 runs
+  seed 0 fold  3 (Subject_03) binary  : 14 epochs, 75s
+  seed 0 fold  3 (Subject_03) quantile: 30 epochs, 148s
+  -> about 2.1 min per model run; about 5.0 h left for the remaining 144 runs
+  seed 0 fold  4 (Subject_04) binary  : 14 epochs, 229s
+  seed 0 fold  4 (Subject_04) quantile: 30 epochs, 109s
+  -> about 2.4 min per model run; about 5.6 h left for the remaining 142 runs
+  seed 0 fold  5 (Subject_05) binary  : 13 epochs, 46s
+  seed 0 fold  5 (Subject_05) quantile: 29 epochs, 101s
+  -> about 2.2 min per model run; about 5.0 h left for the remaining 140 runs
+  seed 0 fold  6 (Subject_06) binary  : 23 epochs, 71s
+  seed 0 fold  6 (Subject_06) quantile: 15 epochs, 46s
+  -> about 2.0 min per model run; about 4.5 h left for the remaining 138 runs
+  seed 0 fold  7 (Subject_07) binary  : 24 epochs, 79s
+  seed 0 fold  7 (Subject_07) quantile: 30 epochs, 103s
+  -> about 1.9 min per model run; about 4.3 h left for the remaining 136 runs
+  seed 0 fold  8 (Subject_08) binary  : 14 epochs, 56s
+  seed 0 fold  8 (Subject_08) quantile: 20 epochs, 72s
+  -> about 1.8 min per model run; about 4.1 h left for the remaining 134 runs
+  seed 0 fold  9 (Subject_09) binary  : 19 epochs, 67s
+  seed 0 fold  9 (Subject_09) quantile: 26 epochs, 98s
+  -> about 1.8 min per model run; about 3.9 h left for the remaining 132 runs
+  seed 0 fold 10 (Subject_10) binary  : 13 epochs, 52s
+  seed 0 fold 10 (Subject_10) quantile: 30 epochs, 107s
+  -> about 1.7 min per model run; about 3.8 h left for the remaining 130 runs
+  seed 0 fold 11 (Subject_11) binary  : 18 epochs, 64s
+  seed 0 fold 11 (Subject_11) quantile: 18 epochs, 70s
+  -> about 1.7 min per model run; about 3.6 h left for the remaining 128 runs
+  seed 0 fold 12 (Subject_12) binary  : 14 epochs, 54s
+  seed 0 fold 12 (Subject_12) quantile: 30 epochs, 122s
+  -> about 1.7 min per model run; about 3.5 h left for the remaining 126 runs
+  seed 0 fold 13 (Subject_13) binary  : 15 epochs, 60s
+  seed 0 fold 13 (Subject_13) quantile: 30 epochs, 105s
+  -> about 1.7 min per model run; about 3.4 h left for the remaining 124 runs
+  seed 0 fold 14 (Subject_14) binary  : 14 epochs, 52s
+  seed 0 fold 14 (Subject_14) quantile: 26 epochs, 95s
+  -> about 1.6 min per model run; about 3.3 h left for the remaining 122 runs
+  seed 0 fold 15 (Subject_15) binary  : 20 epochs, 79s
+  seed 0 fold 15 (Subject_15) quantile: 25 epochs, 102s
+  -> about 1.6 min per model run; about 3.3 h left for the remaining 120 runs
+  seed 1 fold  1 (Subject_01) binary  : 22 epochs, 79s
+  seed 1 fold  1 (Subject_01) quantile: 30 epochs, 114s
+  -> about 1.6 min per model run; about 3.2 h left for the remaining 118 runs
+  seed 1 fold  2 (Subject_02) binary  : 13 epochs, 48s
+  seed 1 fold  2 (Subject_02) quantile: 28 epochs, 104s
+  -> about 1.6 min per model run; about 3.1 h left for the remaining 116 runs
+  seed 1 fold  3 (Subject_03) binary  : 14 epochs, 60s
+  seed 1 fold  3 (Subject_03) quantile: 30 epochs, 107s
+  -> about 1.6 min per model run; about 3.1 h left for the remaining 114 runs
+  seed 1 fold  4 (Subject_04) binary  : 23 epochs, 84s
+  seed 1 fold  4 (Subject_04) quantile: 23 epochs, 87s
+  -> about 1.6 min per model run; about 3.0 h left for the remaining 112 runs
+  seed 1 fold  5 (Subject_05) binary  : 12 epochs, 61s
+  seed 1 fold  5 (Subject_05) quantile: 29 epochs, 121s
+  -> about 1.6 min per model run; about 2.9 h left for the remaining 110 runs
+  seed 1 fold  6 (Subject_06) binary  : 16 epochs, 50s
+  seed 1 fold  6 (Subject_06) quantile: 30 epochs, 94s
+  -> about 1.6 min per model run; about 2.9 h left for the remaining 108 runs
+  seed 1 fold  7 (Subject_07) binary  : 15 epochs, 54s
+  seed 1 fold  7 (Subject_07) quantile: 19 epochs, 71s
+  -> about 1.6 min per model run; about 2.8 h left for the remaining 106 runs
+  seed 1 fold  8 (Subject_08) binary  : 26 epochs, 110s
+  seed 1 fold  8 (Subject_08) quantile: 27 epochs, 103s
+  -> about 1.6 min per model run; about 2.7 h left for the remaining 104 runs
+  seed 1 fold  9 (Subject_09) binary  : 21 epochs, 80s
+  seed 1 fold  9 (Subject_09) quantile: 26 epochs, 98s
+  -> about 1.6 min per model run; about 2.7 h left for the remaining 102 runs
+  seed 1 fold 10 (Subject_10) binary  : 17 epochs, 66s
+  seed 1 fold 10 (Subject_10) quantile: 28 epochs, 114s
+  -> about 1.6 min per model run; about 2.6 h left for the remaining 100 runs
+  seed 1 fold 11 (Subject_11) binary  : 20 epochs, 76s
+  seed 1 fold 11 (Subject_11) quantile: 29 epochs, 112s
+  -> about 1.6 min per model run; about 2.6 h left for the remaining 98 runs
+  seed 1 fold 12 (Subject_12) binary  : 17 epochs, 66s
+  seed 1 fold 12 (Subject_12) quantile: 30 epochs, 120s
+  -> about 1.6 min per model run; about 2.5 h left for the remaining 96 runs
+  seed 1 fold 13 (Subject_13) binary  : 24 epochs, 89s
+  seed 1 fold 13 (Subject_13) quantile: 30 epochs, 110s
+  -> about 1.6 min per model run; about 2.5 h left for the remaining 94 runs
+  seed 1 fold 14 (Subject_14) binary  : 12 epochs, 47s
+  seed 1 fold 14 (Subject_14) quantile: 27 epochs, 106s
+  -> about 1.6 min per model run; about 2.4 h left for the remaining 92 runs
+  seed 1 fold 15 (Subject_15) binary  : 20 epochs, 84s
+  seed 1 fold 15 (Subject_15) quantile: 23 epochs, 85s
+  -> about 1.6 min per model run; about 2.4 h left for the remaining 90 runs
+  seed 2 fold  1 (Subject_01) binary  : 23 epochs, 89s
+  seed 2 fold  1 (Subject_01) quantile: 30 epochs, 125s
+  -> about 1.6 min per model run; about 2.3 h left for the remaining 88 runs
+  seed 2 fold  2 (Subject_02) binary  : 14 epochs, 53s
+  seed 2 fold  2 (Subject_02) quantile: 25 epochs, 90s
+  -> about 1.6 min per model run; about 2.3 h left for the remaining 86 runs
+  seed 2 fold  3 (Subject_03) binary  : 18 epochs, 75s
+  seed 2 fold  3 (Subject_03) quantile: 28 epochs, 117s
+  -> about 1.6 min per model run; about 2.2 h left for the remaining 84 runs
+  seed 2 fold  4 (Subject_04) binary  : 21 epochs, 79s
+  seed 2 fold  4 (Subject_04) quantile: 30 epochs, 117s
+  -> about 1.6 min per model run; about 2.2 h left for the remaining 82 runs
+  seed 2 fold  5 (Subject_05) binary  : 16 epochs, 67s
+  seed 2 fold  5 (Subject_05) quantile: 30 epochs, 126s
+  -> about 1.6 min per model run; about 2.1 h left for the remaining 80 runs
+  seed 2 fold  6 (Subject_06) binary  : 15 epochs, 50s
+  seed 2 fold  6 (Subject_06) quantile: 30 epochs, 111s
+  -> about 1.6 min per model run; about 2.1 h left for the remaining 78 runs
+  seed 2 fold  7 (Subject_07) binary  : 18 epochs, 74s
+  seed 2 fold  7 (Subject_07) quantile: 30 epochs, 108s
+  -> about 1.6 min per model run; about 2.0 h left for the remaining 76 runs
+  seed 2 fold  8 (Subject_08) binary  : 15 epochs, 61s
+  seed 2 fold  8 (Subject_08) quantile: 30 epochs, 120s
+  -> about 1.6 min per model run; about 1.9 h left for the remaining 74 runs
+  seed 2 fold  9 (Subject_09) binary  : 15 epochs, 67s
+  seed 2 fold  9 (Subject_09) quantile: 18 epochs, 80s
+  -> about 1.6 min per model run; about 1.9 h left for the remaining 72 runs
+  seed 2 fold 10 (Subject_10) binary  : 17 epochs, 65s
+  seed 2 fold 10 (Subject_10) quantile: 30 epochs, 114s
+  -> about 1.6 min per model run; about 1.8 h left for the remaining 70 runs
+  seed 2 fold 11 (Subject_11) binary  : 14 epochs, 58s
+  seed 2 fold 11 (Subject_11) quantile: 30 epochs, 128s
+  -> about 1.6 min per model run; about 1.8 h left for the remaining 68 runs
+  seed 2 fold 12 (Subject_12) binary  : 20 epochs, 81s
+  seed 2 fold 12 (Subject_12) quantile: 24 epochs, 95s
+  -> about 1.6 min per model run; about 1.7 h left for the remaining 66 runs
+  seed 2 fold 13 (Subject_13) binary  : 17 epochs, 69s
+  seed 2 fold 13 (Subject_13) quantile: 26 epochs, 107s
+  -> about 1.6 min per model run; about 1.7 h left for the remaining 64 runs
+  seed 2 fold 14 (Subject_14) binary  : 22 epochs, 98s
+  seed 2 fold 14 (Subject_14) quantile: 30 epochs, 113s
+  -> about 1.6 min per model run; about 1.6 h left for the remaining 62 runs
+  seed 2 fold 15 (Subject_15) binary  : 14 epochs, 60s
+  seed 2 fold 15 (Subject_15) quantile: 16 epochs, 68s
+  -> about 1.6 min per model run; about 1.6 h left for the remaining 60 runs
+  seed 3 fold  1 (Subject_01) binary  : 15 epochs, 67s
+  seed 3 fold  1 (Subject_01) quantile: 30 epochs, 133s
+  -> about 1.6 min per model run; about 1.5 h left for the remaining 58 runs
+  seed 3 fold  2 (Subject_02) binary  : 18 epochs, 71s
+  seed 3 fold  2 (Subject_02) quantile: 24 epochs, 96s
+  -> about 1.6 min per model run; about 1.5 h left for the remaining 56 runs
+  seed 3 fold  3 (Subject_03) binary  : 12 epochs, 55s
+  seed 3 fold  3 (Subject_03) quantile: 15 epochs, 70s
+  -> about 1.6 min per model run; about 1.4 h left for the remaining 54 runs
+  seed 3 fold  4 (Subject_04) binary  : 15 epochs, 73s
+  seed 3 fold  4 (Subject_04) quantile: 28 epochs, 116s
+  -> about 1.6 min per model run; about 1.4 h left for the remaining 52 runs
+  seed 3 fold  5 (Subject_05) binary  : 16 epochs, 67s
+  seed 3 fold  5 (Subject_05) quantile: 25 epochs, 110s
+  -> about 1.6 min per model run; about 1.3 h left for the remaining 50 runs
+  seed 3 fold  6 (Subject_06) binary  : 27 epochs, 109s
+  seed 3 fold  6 (Subject_06) quantile: 30 epochs, 115s
+  -> about 1.6 min per model run; about 1.3 h left for the remaining 48 runs
+  seed 3 fold  7 (Subject_07) binary  : 20 epochs, 81s
+  seed 3 fold  7 (Subject_07) quantile: 30 epochs, 125s
+  -> about 1.6 min per model run; about 1.2 h left for the remaining 46 runs
+  seed 3 fold  8 (Subject_08) binary  : 19 epochs, 98s
+  seed 3 fold  8 (Subject_08) quantile: 24 epochs, 119s
+  -> about 1.6 min per model run; about 1.2 h left for the remaining 44 runs
+  seed 3 fold  9 (Subject_09) binary  : 17 epochs, 75s
+  seed 3 fold  9 (Subject_09) quantile: 30 epochs, 135s
+  -> about 1.6 min per model run; about 1.1 h left for the remaining 42 runs
+  seed 3 fold 10 (Subject_10) binary  : 14 epochs, 71s
+  seed 3 fold 10 (Subject_10) quantile: 18 epochs, 83s
+  -> about 1.6 min per model run; about 1.1 h left for the remaining 40 runs
+  seed 3 fold 11 (Subject_11) binary  : 12 epochs, 55s
+  seed 3 fold 11 (Subject_11) quantile: 30 epochs, 135s
+  -> about 1.6 min per model run; about 1.0 h left for the remaining 38 runs
+  seed 3 fold 12 (Subject_12) binary  : 13 epochs, 67s
+  seed 3 fold 12 (Subject_12) quantile: 30 epochs, 154s
+  -> about 1.6 min per model run; about 1.0 h left for the remaining 36 runs
+  seed 3 fold 13 (Subject_13) binary  : 14 epochs, 62s
+  seed 3 fold 13 (Subject_13) quantile: 30 epochs, 131s
+  -> about 1.6 min per model run; about 0.9 h left for the remaining 34 runs
+  seed 3 fold 14 (Subject_14) binary  : 13 epochs, 63s
+  seed 3 fold 14 (Subject_14) quantile: 17 epochs, 85s
+  -> about 1.6 min per model run; about 0.8 h left for the remaining 32 runs
+  seed 3 fold 15 (Subject_15) binary  : 17 epochs, 81s
+  seed 3 fold 15 (Subject_15) quantile: 30 epochs, 137s
+  -> about 1.6 min per model run; about 0.8 h left for the remaining 30 runs
+  seed 4 fold  1 (Subject_01) binary  : 20 epochs, 97s
+  seed 4 fold  1 (Subject_01) quantile: 30 epochs, 156s
+  -> about 1.6 min per model run; about 0.7 h left for the remaining 28 runs
+  seed 4 fold  2 (Subject_02) binary  : 14 epochs, 64s
+  seed 4 fold  2 (Subject_02) quantile: 27 epochs, 121s
+  -> about 1.6 min per model run; about 0.7 h left for the remaining 26 runs
+  seed 4 fold  3 (Subject_03) binary  : 16 epochs, 82s
+  seed 4 fold  3 (Subject_03) quantile: 30 epochs, 169s
+  -> about 1.6 min per model run; about 0.6 h left for the remaining 24 runs
+  seed 4 fold  4 (Subject_04) binary  : 16 epochs, 83s
+  seed 4 fold  4 (Subject_04) quantile: 30 epochs, 137s
+  -> about 1.6 min per model run; about 0.6 h left for the remaining 22 runs
+  seed 4 fold  5 (Subject_05) binary  : 12 epochs, 64s
+  seed 4 fold  5 (Subject_05) quantile: 30 epochs, 198s
+  -> about 1.6 min per model run; about 0.5 h left for the remaining 20 runs
+  seed 4 fold  6 (Subject_06) binary  : 21 epochs, 142s
+  seed 4 fold  6 (Subject_06) quantile: 17 epochs, 118s
+  -> about 1.6 min per model run; about 0.5 h left for the remaining 18 runs
+  seed 4 fold  7 (Subject_07) binary  : 17 epochs, 127s
+  seed 4 fold  7 (Subject_07) quantile: 30 epochs, 208s
+  -> about 1.7 min per model run; about 0.4 h left for the remaining 16 runs
+  seed 4 fold  8 (Subject_08) binary  : 13 epochs, 105s
+  seed 4 fold  8 (Subject_08) quantile: 24 epochs, 160s
+  -> about 1.7 min per model run; about 0.4 h left for the remaining 14 runs
+  seed 4 fold  9 (Subject_09) binary  : 14 epochs, 88s
+  seed 4 fold  9 (Subject_09) quantile: 30 epochs, 196s
+  -> about 1.7 min per model run; about 0.3 h left for the remaining 12 runs
+  seed 4 fold 10 (Subject_10) binary  : 17 epochs, 110s
+  seed 4 fold 10 (Subject_10) quantile: 30 epochs, 191s
+  -> about 1.7 min per model run; about 0.3 h left for the remaining 10 runs
+  seed 4 fold 11 (Subject_11) binary  : 11 epochs, 82s
+  seed 4 fold 11 (Subject_11) quantile: 30 epochs, 190s
+  -> about 1.7 min per model run; about 0.2 h left for the remaining 8 runs
+  seed 4 fold 12 (Subject_12) binary  : 20 epochs, 137s
+  seed 4 fold 12 (Subject_12) quantile: 30 epochs, 252s
+  -> about 1.7 min per model run; about 0.2 h left for the remaining 6 runs
+  seed 4 fold 13 (Subject_13) binary  : 10 epochs, 87s
+  seed 4 fold 13 (Subject_13) quantile: 30 epochs, 345s
+  -> about 1.7 min per model run; about 0.1 h left for the remaining 4 runs
+  seed 4 fold 14 (Subject_14) binary  : 17 epochs, 387s
+  seed 4 fold 14 (Subject_14) quantile: 30 epochs, 670s
+  -> about 1.8 min per model run; about 0.1 h left for the remaining 2 runs
+  seed 4 fold 15 (Subject_15) binary  : 16 epochs, 446s
+  seed 4 fold 15 (Subject_15) quantile: 30 epochs, 589s
+  -> about 1.9 min per model run; about 0.0 h left for the remaining 0 runs
+finished: 150 new model runs in 291.1 min
+summary tables written to results\summary
+figure: results\figures\coverage_by_person.png
+figure: results\figures\slip_sweep.png
